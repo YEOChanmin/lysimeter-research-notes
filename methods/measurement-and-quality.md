@@ -21,4 +21,12 @@ The 19 October field records contain replacements, calibration changes, pot move
 
 A valid zero, an absent measurement, a failed query and an invalid sample are different states. Do not fill gaps with zero for convenience. Minute or hourly summaries may not preserve every sample-level trial field, so a summary chart should not be mistaken for the last raw measurement.
 
+## Follow-up measurement questions recorded on 25 November 2026
+
+I record the measurement definition alongside its source. [Projected leaf area](../journal/what-a-top-view-can-measure.md), a hand outline on a photograph and harvested-leaf area answer related questions with different views of the plant.
+
+For [comparisons across interventions](../journal/keeping-comparisons-traceable-after-a-calibration-change.md), I retain calibration and control-reference identities for each interval. A derived series records the correction rule and links back to the original observations. Estimated boundaries carry their basis.
+
+[Rolling summaries](../journal/when-a-smoother-trace-still-needs-a-coverage-flag.md) retain a window definition, coverage and condition flags beside the original interval values.
+
 [Methods index](README.md) · [Evidence and limitations](evidence-and-limitations.md)

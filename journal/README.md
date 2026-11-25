@@ -1,6 +1,14 @@
 # Research journal
 
-Entries connect design intentions with field evidence. Field entries are dated by the events or records discussed. Other tables indicate writing and publication dates where recorded. This index was reviewed on 11 November 2026.
+Entries connect design intentions with field evidence. Field entries are dated by the events or records discussed. Other tables indicate writing and publication dates where recorded. This index was reviewed on 25 November 2026.
+
+## Measurement definitions and comparison windows
+
+| Written / published | Entry | Scope |
+| --- | --- | --- |
+| 25 Nov 2026 / 25 Nov 2026 | [What a top view can measure](what-a-top-view-can-measure.md) | Projected area, hand outlines and harvested leaves with invented layouts |
+| 25 Nov 2026 / 25 Nov 2026 | [Keeping comparisons traceable after a calibration change](keeping-comparisons-traceable-after-a-calibration-change.md) | Calibration and control reference records with a fictional reference check |
+| 25 Nov 2026 / 25 Nov 2026 | [When a smoother trace still needs a coverage flag](when-a-smoother-trace-still-needs-a-coverage-flag.md) | Invented rolling-median example with missing observations and condition labels |
 
 ## Cycle changeover and analysis preparation
 

@@ -18,4 +18,8 @@ For an independent evaluation, I need a documented image set and reference outli
 
 If evaluation leads me to revise the area calculation, I will record the revision under a new version and label the results used to guide that revision as development evidence. An independent assessment of the revised version would require a separate set. The freeze gives me a way to trace what I used when I eventually report a comparison against independent reference outlines.
 
+## Follow-up recorded on 25 November 2026
+
+I have added height-based diagnostics beside the original projected-area series. I record the geometry inputs and the identity of each derived result so I can inspect how the diagnostic relates to the frozen method. The [measurement definition note](what-a-top-view-can-measure.md) describes the comparison I want to make.
+
 [Earlier notes on tracking changes through a release](2026-10-24-from-review-to-traceable-release.md) · [Research journal](README.md)
