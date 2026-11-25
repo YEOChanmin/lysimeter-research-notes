@@ -5,7 +5,7 @@
 **Development period covered:** the early HX711 configuration through 22 September 2026  
 **Status:** retrospective based on selected internal project records; no new experiments or statistical reanalysis were performed for this entry.
 
-This notebook documents my MSc research on a lysimeter system, including the transition from HX711 to ADS1256. My professor established the overall research direction, and I developed the detailed design and overall implementation with AI assistance. The system was not inherited from the earlier undergraduate project.
+This notebook documents my MSc research on a lysimeter system, including the transition from HX711 to ADS1256. My professor established the overall research direction, and I developed the detailed design and overall implementation with AI assistance. I reused the steel frame from an earlier project.
 
 The early measurement path used HX711 channels for the plant platform and drainage container. Looking back, the useful story is how the questions changed: from obtaining a reading to understanding whether it represented a valid, comparable measurement.
 
@@ -54,5 +54,7 @@ These are internal record descriptions, not links to publicly available datasets
 | E5 | Evidence and gap review, 8 October 2026 | Research chronology and the missing controlled ADC comparison |
 
 **Correction, 21 October 2026:** The opening and E5 description have been corrected to remove an unsupported inference that the system was inherited from an earlier project. The researcher's account of the division of work is documented in [My contributions and research support](../docs/MY_CONTRIBUTIONS.md).
+
+**Clarification, 25 November 2026.** The researcher confirmed that the steel frame was reused from an earlier project. The detailed design and overall implementation for this MSc project are described in the contribution statement.
 
 [Measurement and quality](../methods/measurement-and-quality.md) · [Evidence and limitations](../methods/evidence-and-limitations.md) · [Journal](README.md) · [Home](../README.md)

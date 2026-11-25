@@ -12,7 +12,7 @@ The purpose is to make the basis for later analysis visible: what a value repres
 
 ## My role and research support
 
-I am Chanmin Yeo, an MSc researcher at PGIA, University of Peradeniya. My professor established the overall research direction. I developed the detailed design and overall implementation of the lysimeter system, with assistance from AI tools. The system was not inherited from an earlier project.
+I am Chanmin Yeo, an MSc researcher at PGIA, University of Peradeniya. My professor established the overall research direction. I developed the detailed design and overall implementation of the lysimeter system, with assistance from AI tools. I reused the steel frame from an earlier project.
 
 [My contributions and research support](docs/MY_CONTRIBUTIONS.md) explains these roles and links to selected work and its evidence limits.
 

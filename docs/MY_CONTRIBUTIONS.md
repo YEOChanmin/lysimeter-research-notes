@@ -2,7 +2,7 @@
 
 **Researcher:** Chanmin Yeo  
 **Context:** MSc research, PGIA, University of Peradeniya  
-**Updated:** 21 October 2026
+**Updated:** 25 November 2026
 
 ## The research question behind this notebook
 
@@ -12,7 +12,7 @@ This notebook documents the development process, the evidence available for part
 
 ## My role and the support I receive
 
-My professor established the overall research direction. I developed the detailed design and overall implementation of the lysimeter system for my MSc research, with assistance from AI tools. The system was not inherited from an earlier project.
+My professor established the overall research direction. I developed the detailed design and overall implementation of the lysimeter system for my MSc research, with assistance from AI tools. I reused the steel frame from an earlier project.
 
 | Contributor | Role |
 | --- | --- |
