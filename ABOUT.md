@@ -24,7 +24,7 @@ I am Chanmin Yeo, an MSc researcher at PGIA, University of Peradeniya. My profes
 - **Worked examples:** six transcribed reported readings with executable calculation and a figure, plus a separate synthetic teaching example of valid zero, missing and invalid readings; each has explicit limits.
 - **Reproducibility documentation:** the requirements for future operational-source and test releases.
 
-Literature notes may be added later. Each should identify the paper, its claims, methods, results and limitations, the relevant source locations, and questions for this system. No literature review or publication list is claimed in this edition.
+In [my reading of Evett et al. (2025)](journal/before-calling-a-mass-loss-evapotranspiration.md), I ask what needs to be weighed or accounted for before I can interpret a mass loss as evapotranspiration. The note links the paper to that question and records which passages I checked. The [literature and methods index](journal/README.md#literature-and-methods-readings) gives the publication date and the status of my interpretation review.
 
 ## Reading the evidence
 

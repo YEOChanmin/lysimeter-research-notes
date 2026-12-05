@@ -2,6 +2,8 @@
 
 Entries connect design intentions with field evidence. Field entries are dated by the events or records discussed. Other tables indicate writing and publication dates where recorded. This index was reviewed on 5 December 2026.
 
+For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads1256.md) from an unexpected zero to a calibration decision. To see how I read a published method alongside my own measurements, start with the [literature and methods readings](#literature-and-methods-readings).
+
 ## Cycle closure and decision records
 
 | Written / published | Entry | Scope |
@@ -79,7 +81,7 @@ The [blank change-and-exclusion ledger](../templates/change-and-exclusion-ledger
 
 ## Writing the next entry
 
-Use the [research-note template](../templates/research-note.md). Record the question, change, evidence, limitations and next question, then link the entry from this index and the home page.
+Use the [research-note template](../templates/research-note.md). Record the question, change, evidence, limitations and next question, then add the entry to this index. The home page highlights selected recent entries.
 
 Keep literature citations distinct from field records. Cite actual source locations for paper-based claims. Corrections should include their date and reason. Do not paste private paths, operational addresses, credentials or authorization records into a public entry.
 
