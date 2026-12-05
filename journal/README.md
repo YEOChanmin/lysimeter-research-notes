@@ -42,6 +42,9 @@ For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads
 
 | Written / published | Entry | Scope |
 | --- | --- | --- |
+| 5 Dec 2026 / 5 Dec 2026 | [What a filter can erase from a lysimeter record](what-a-filter-can-erase-from-a-lysimeter-record.md) | Peters et al. (2014). How smoothing and thresholds affect a short mass change. |
+| 5 Dec 2026 / 5 Dec 2026 | [When can an overhead photograph estimate lettuce leaf area?](when-an-overhead-photograph-can-estimate-lettuce-leaf-area.md) | Jeong et al. (2024). Projected canopy size, harvest references and prediction error. |
+| 5 Dec 2026 / 5 Dec 2026 | [Matching modelled transpiration to pot measurements](matching-modelled-transpiration-to-pot-measurements.md) | Graamans et al. (2017). Matching the water flux, cultivation area per plant and measurement interval. |
 | 3 Nov 2026 / 3 Nov 2026 | [Before calling a mass loss evapotranspiration](before-calling-a-mass-loss-evapotranspiration.md) | Evett et al. (2025) methods reading; cited PDF passages checked; researcher interpretation review pending; no new measurements |
 
 ## Measurement interpretation notes

@@ -12,7 +12,8 @@ For a short exercise using only the Python standard library, try the [valid zero
 
 ## Recent entries
 
+- **5 December 2026** · Three papers helped me frame three measurement questions. Which mass changes survive smoothing? What leaf area can a camera see? When can I compare a pot's water loss with modelled transpiration? [Read the three literature notes](journal/README.md#literature-and-methods-readings)
 - **5 December 2026** · When Cycle 2 ended, I preserved the observations. I then recorded which intervals to include so a reader could trace a later analysis back to those choices. [Closing a growing cycle](journal/closing-a-growing-cycle-and-fixing-its-analysis-record.md)
 - **5 December 2026** · How precisely can a photograph or a change in a mass trace tell us when an event ended? Three fictional entries illustrate an observed time, an upper bound and an estimate. [Keeping estimated event boundaries visible](journal/keeping-estimated-event-boundaries-visible.md)
 
-The [research journal](journal/README.md) holds the full index, including [literature and methods readings](journal/README.md#literature-and-methods-readings). For the system layout and the scope of the public material, see the [architecture guide](docs/ARCHITECTURE.md), [methods notes](methods/README.md) and [repository guide](docs/REPOSITORY_CONTENTS.md).
+The [research journal](journal/README.md) holds the full index. For the system layout and the scope of the public material, see the [architecture guide](docs/ARCHITECTURE.md), [methods notes](methods/README.md) and [repository guide](docs/REPOSITORY_CONTENTS.md).
