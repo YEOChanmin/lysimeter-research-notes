@@ -42,6 +42,9 @@ For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads
 
 | Written / published | Entry | Scope |
 | --- | --- | --- |
+| 5 Dec 2026 / 5 Dec 2026 | [Can a pot scale resolve a seedling's water loss?](can-a-pot-scale-resolve-a-seedlings-water-loss.md) | Pineda-Castro et al. (2024). Small mass changes, leaf-area normalization and a proposed check of daily loss. |
+| 5 Dec 2026 / 5 Dec 2026 | [What an intact rosette hides from the camera](what-an-intact-rosette-hides-from-the-camera.md) | Weraduwage et al. (2015). Projected area and total leaf area measured on the same plant. |
+| 5 Dec 2026 / 5 Dec 2026 | [Which light source does a lux conversion assume?](which-light-source-does-a-lux-conversion-assume.md) | Thimijan and Heins (1983). Converting lux to PPFD for a specified light source and checking an LED estimate. |
 | 5 Dec 2026 / 5 Dec 2026 | [What a filter can erase from a lysimeter record](what-a-filter-can-erase-from-a-lysimeter-record.md) | Peters et al. (2014). How smoothing and thresholds affect a short mass change. |
 | 5 Dec 2026 / 5 Dec 2026 | [When can an overhead photograph estimate lettuce leaf area?](when-an-overhead-photograph-can-estimate-lettuce-leaf-area.md) | Jeong et al. (2024). Projected canopy size, harvest references and prediction error. |
 | 5 Dec 2026 / 5 Dec 2026 | [Matching modelled transpiration to pot measurements](matching-modelled-transpiration-to-pot-measurements.md) | Graamans et al. (2017). Matching the water flux, cultivation area per plant and measurement interval. |

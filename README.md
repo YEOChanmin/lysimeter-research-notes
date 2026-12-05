@@ -12,7 +12,8 @@ For a short exercise using only the Python standard library, try the [valid zero
 
 ## Recent entries
 
-- **5 December 2026** · Three papers helped me frame three measurement questions. Which mass changes survive smoothing? What leaf area can a camera see? When can I compare a pot's water loss with modelled transpiration? [Read the three literature notes](journal/README.md#literature-and-methods-readings)
+- **5 December 2026** · Can a pot scale resolve a seedling's water loss? How much leaf area does an overhead photograph show as a plant grows? Which light source does a lux conversion assume? [Read the three new literature notes](journal/README.md#literature-and-methods-readings)
+- **5 December 2026** · Three earlier papers helped me frame three measurement questions. Which mass changes survive smoothing? What leaf area can a camera see? When can I compare a pot's water loss with modelled transpiration? [Start with the note on filtering a lysimeter record](journal/what-a-filter-can-erase-from-a-lysimeter-record.md)
 - **5 December 2026** · When Cycle 2 ended, I preserved the observations. I then recorded which intervals to include so a reader could trace a later analysis back to those choices. [Closing a growing cycle](journal/closing-a-growing-cycle-and-fixing-its-analysis-record.md)
 - **5 December 2026** · How precisely can a photograph or a change in a mass trace tell us when an event ended? Three fictional entries illustrate an observed time, an upper bound and an estimate. [Keeping estimated event boundaries visible](journal/keeping-estimated-event-boundaries-visible.md)
 
