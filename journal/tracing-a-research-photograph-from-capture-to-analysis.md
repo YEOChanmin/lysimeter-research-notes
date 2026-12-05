@@ -23,3 +23,7 @@ Suppose a fictional camera starts viewing a different plant at 10:00 UTC. All ti
 When an assignment is confirmed, I record its evidence and keep the original metadata available for audit. For a projected leaf area analysis, I also check that the relevant plant and reference objects are visible and that the frame has the geometry information required by the method. This gives me a record of both the image's identity and its eligibility for the intended analysis.
 
 [Notes on freezing the area method](freezing-an-analysis-method-before-the-next-dataset.md) · [Research journal](README.md)
+
+## Follow-up recorded on 5 December 2026
+
+The C3 capture plan was installed on 3 December. The cycle switch and the effective time of each transplanted plant are recorded separately. Capture-plan checks, identity-mapping checks and evaluation of area estimates each support different claims. A successful identity check leaves measurement accuracy and unmatched comparison records as separate questions.

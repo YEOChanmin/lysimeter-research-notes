@@ -21,3 +21,7 @@ The rule goes into the analysis record, alongside the evidence used to place the
 Before using an export to compare the cycles, I check how it applies the two boundaries to per-record timestamps and how it handles summaries that straddle a boundary. I also assess comparability where the setup changed. In a weighing study, plant handling, drainage and irrigation can all change the recorded mass around a transition. The recorded changeover gives those readings context for the mass-balance review.
 
 [Earlier notes on interpreting a mass change](before-calling-a-mass-loss-evapotranspiration.md) · [Research journal](README.md)
+
+## Follow-up recorded on 5 December 2026
+
+Cycle 2 ended and the Cycle 3 transition began on 3 December 2026. The C2 preservation record was fixed on 4 December. The [cycle-closure note](closing-a-growing-cycle-and-fixing-its-analysis-record.md) connects that record with later selection decisions. Cycle membership, the transition interval and the effective identity of each newly planted individual have separate boundaries.

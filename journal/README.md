@@ -1,6 +1,13 @@
 # Research journal
 
-Entries connect design intentions with field evidence. Field entries are dated by the events or records discussed. Other tables indicate writing and publication dates where recorded. This index was reviewed on 25 November 2026.
+Entries connect design intentions with field evidence. Field entries are dated by the events or records discussed. Other tables indicate writing and publication dates where recorded. This index was reviewed on 5 December 2026.
+
+## Cycle closure and decision records
+
+| Written / published | Entry | Scope |
+| --- | --- | --- |
+| 5 Dec 2026 / 5 Dec 2026 | [Closing a growing cycle and fixing its analysis record](closing-a-growing-cycle-and-fixing-its-analysis-record.md) | C2 closure, preservation, selection and remaining review stages |
+| 5 Dec 2026 / 5 Dec 2026 | [Keeping estimated event boundaries visible](keeping-estimated-event-boundaries-visible.md) | Fictional event ledger distinguishing observed, bounded and estimated times |
 
 ## Measurement definitions and comparison windows
 

@@ -23,3 +23,7 @@ If evaluation leads me to revise the area calculation, I will record the revisio
 I have added height-based diagnostics beside the original projected-area series. I record the geometry inputs and the identity of each derived result so I can inspect how the diagnostic relates to the frozen method. The [measurement definition note](what-a-top-view-can-measure.md) describes the comparison I want to make.
 
 [Earlier notes on tracking changes through a release](2026-10-24-from-review-to-traceable-release.md) · [Research journal](README.md)
+
+## Follow-up recorded on 5 December 2026
+
+Later work changed camera identity handling and geometry-related guards. I retain dated source hashes and review findings beside the earlier freeze. A method label alone cannot identify the implementation that produced a result. The C3 identity fix check covers its stated software cases; it does not establish independent field validation of area estimates. Earlier geometry and comparison-link questions remain visible in the private review trace.

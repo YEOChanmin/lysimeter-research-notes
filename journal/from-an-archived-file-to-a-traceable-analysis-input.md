@@ -43,3 +43,7 @@ This is particularly useful at a cycle transition. A file can contain observatio
 When I return to a figure or table, I want to identify the files, schema, selection decisions and processing version that produced it. I can then examine the measurement context and the method's suitability for that research question. Recording the chain makes that review possible.
 
 [Backup verification](2026-10-24-what-a-recovered-backup-proves.md) · [Method versioning](freezing-an-analysis-method-before-the-next-dataset.md) · [Research journal](README.md)
+
+## Follow-up recorded on 5 December 2026
+
+The completed C2 dataset now has a dated preservation record and a later confirmed selection ledger. The original freeze record retains the decision state at its creation. The [cycle-closure note](closing-a-growing-cycle-and-fixing-its-analysis-record.md) explains why a final run needs both input identity and the version of the decisions applied to it.

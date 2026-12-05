@@ -47,3 +47,7 @@ This entry starts a continuing research-records topic. It does not announce that
 My professor established the overall research direction. I developed the detailed system with AI assistance; AI also assisted with this English draft. The [contribution statement](../docs/MY_CONTRIBUTIONS.md) records that division of work.
 
 [Research journal](README.md) · [Home](../README.md)
+
+## Follow-up recorded on 5 December 2026
+
+The C2 closure review linked its dated preservation record to daily backup manifests and field-record hashes. The current check compared the pinned field records with their saved hashes. This is narrower evidence than rerunning a complete backup recovery. The [new cycle-closure entry](closing-a-growing-cycle-and-fixing-its-analysis-record.md) records the distinction.

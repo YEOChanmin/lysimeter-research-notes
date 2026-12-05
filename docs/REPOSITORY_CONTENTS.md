@@ -1,6 +1,6 @@
 # Repository Contents
 
-**Documentation guide updated:** 25 November 2026. This is a selected research notebook, not an operational deployment package.
+**Documentation guide updated:** 5 December 2026. This is a selected research notebook, not an operational deployment package.
 
 ## Where to start
 
@@ -19,6 +19,7 @@
 
 | Topic | Public material | Boundary |
 | --- | --- | --- |
+| Cycle closure and decisions | [Two new process notes](../journal/README.md#cycle-closure-and-decision-records) | Date-level status and a fictional event ledger; final experimental outcomes remain private |
 | Definitions and comparison windows | [Three journal entries](../journal/README.md#measurement-definitions-and-comparison-windows) | Measurement definitions and invented layouts, reference readings and rolling windows |
 | Analysis input provenance | [From archive to analysis input](../journal/from-an-archived-file-to-a-traceable-analysis-input.md) | Entirely invented files with checked checksums and explicit interpretation steps |
 | Cycle changeover and analysis preparation | [Five linked journal entries](../journal/README.md#cycle-changeover-and-analysis-preparation) | Date-level field record, method and selection decisions, and fictional worked examples |

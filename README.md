@@ -25,12 +25,13 @@ Conceptual flow based on the device-local supply transition recorded on 19 Octob
 5. [Design decisions](docs/DESIGN_DECISIONS.md): separating valid zero from missing readings and defining the calibration boundary.
 6. [My contributions](docs/MY_CONTRIBUTIONS.md): my role, professor guidance and AI assistance.
 
-> **Documentation edition: 25 November 2026.** This repository contains research notes, documentation templates, an offline worked analysis using six transcribed reported readings, and synthetic teaching examples. Operational application code, firmware, full experimental datasets and field photographs are not included. Historical results below are summaries of local records; preparing this edition did not involve new operational tests.
+> **Documentation edition: 5 December 2026.** This repository contains research notes, documentation templates, an offline worked analysis using six transcribed reported readings, and synthetic teaching examples. Operational application code, firmware, full experimental datasets and field photographs are not included. Historical results below are summaries of local records; preparing this edition did not involve new operational tests.
 
 ## Recent entries
 
 | Date | Entry | Evidence status |
 | --- | --- | --- |
+| 5 Dec 2026 (published) | [Closing a cycle and retaining estimated boundaries](journal/README.md#cycle-closure-and-decision-records) | Date-level project update and a fictional decision ledger |
 | 25 Nov 2026 (published) | [Measurement definitions and comparison windows](journal/README.md#measurement-definitions-and-comparison-windows) | Three process notes with invented numerical examples |
 | 11 Nov 2026 (written) | [From an archived file to a traceable analysis input](journal/from-an-archived-file-to-a-traceable-analysis-input.md) | Invented CSV files with checked hashes, schema and selection records |
 | 9–10 Nov 2026 (written) | [Cycle changeover and analysis preparation](journal/README.md#cycle-changeover-and-analysis-preparation) | Five notes on the cycle boundary, method freeze, exclusion ledger, minute coverage and photo provenance |
