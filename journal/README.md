@@ -1,6 +1,6 @@
 # Research journal
 
-Entries connect design intentions with field evidence. Field entries are dated by the events or records discussed. Other tables indicate writing and publication dates where recorded. This index was reviewed on 5 December 2026.
+Entries connect design intentions with field evidence. Field entries are dated by the events or records discussed. Other tables indicate writing and publication dates where recorded. This index was reviewed on 6 December 2026.
 
 For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads1256.md) from an unexpected zero to a calibration decision. To see how I read a published method alongside my own measurements, start with the [literature and methods readings](#literature-and-methods-readings).
 
@@ -42,6 +42,9 @@ For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads
 
 | Written / published | Entry | Scope |
 | --- | --- | --- |
+| 5 Dec 2026 / 6 Dec 2026 | [What water depth does a 12 g change represent?](checking-the-depth-behind-a-lysimeter-mass.md) | Misra, Padhi and Payero (2011). Converting a 12 g load-cell deviation to water depth and checking a tenfold discrepancy. |
+| 5 Dec 2026 / 6 Dec 2026 | [What can eighteen views measure on a head of lettuce?](what-eighteen-views-can-measure-on-a-lettuce.md) | Hu et al. (2018). Why a high R² for projected lettuce area can coexist with a large percentage error. |
+| 5 Dec 2026 / 6 Dec 2026 | [What energy belongs in a Priestley–Taylor estimate?](what-energy-belongs-in-a-priestley-taylor-estimate.md) | Priestley and Taylor (1972). Where the coefficient 1.26 comes from and which energy measurements Equation 14 requires. |
 | 5 Dec 2026 / 5 Dec 2026 | [Can a pot scale resolve a seedling's water loss?](can-a-pot-scale-resolve-a-seedlings-water-loss.md) | Pineda-Castro et al. (2024). Small mass changes, leaf-area normalization and a proposed check of daily loss. |
 | 5 Dec 2026 / 5 Dec 2026 | [What an intact rosette hides from the camera](what-an-intact-rosette-hides-from-the-camera.md) | Weraduwage et al. (2015). Projected area and total leaf area measured on the same plant. |
 | 5 Dec 2026 / 5 Dec 2026 | [Which light source does a lux conversion assume?](which-light-source-does-a-lux-conversion-assume.md) | Thimijan and Heins (1983). Converting lux to PPFD for a specified light source and checking an LED estimate. |
