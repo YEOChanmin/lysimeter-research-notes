@@ -30,3 +30,7 @@ Consider an invented harvest pair. A hand outline of the intact plant covers **7
 ## How I would apply the paired design
 
 For lettuce, I would keep the last eligible overhead image, its scale and timestamp, a manual outline and a harvest-area reference under the same plant identity. I would check mask bias in cm² against the outline first. Then I would examine signed errors against total area by size and overlap, keeping all images of a plant together when holding out data. The Arabidopsis experiment gives me a way to construct the reference pair. A lettuce correction factor would require lettuce pairs across the size range where I intend to use it. [Earlier note on estimating lettuce leaf area from an overhead photograph](https://github.com/YEOChanmin/lysimeter-research-notes/blob/main/journal/when-an-overhead-photograph-can-estimate-lettuce-leaf-area.md)
+
+## Follow-up recorded on 7 December 2026
+
+In my lettuce harvest records, repeated photographs of one set of detached leaves had to count toward its area only once. I recorded how I identified the sets and how a clipped leaf affected the projected-to-harvest area ratio. [The paired lettuce photographs](when-a-leaf-tip-falls-outside-the-harvest-photo.md)

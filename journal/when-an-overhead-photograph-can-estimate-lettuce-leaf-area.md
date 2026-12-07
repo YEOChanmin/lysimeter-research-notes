@@ -37,3 +37,7 @@ I would compare projected area used directly as a rough baseline with a simple r
 ## Remaining question
 
 If error increases for larger plants, how much comes from segmentation and how much from the visible canopy missing overlapped leaves? The manual-outline comparison and the separate harvest reference give me a way to investigate those two sources of error.
+
+## Follow-up recorded on 7 December 2026
+
+I matched the overhead and harvest-board images by plant in the December lettuce harvest. One cut leaf extended beyond the frame, so I carried a lower-bound flag into that plant’s harvest reference. [How I used the pair](when-a-leaf-tip-falls-outside-the-harvest-photo.md)

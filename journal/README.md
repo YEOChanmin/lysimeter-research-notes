@@ -98,6 +98,7 @@ The [blank change-and-exclusion ledger](../templates/change-and-exclusion-ledger
 
 | Written | Development period | Entry |
 | --- | --- | --- |
+| 7 Dec 2026 | 3–4 Dec 2026 harvest and image analysis | [When a leaf tip falls outside the harvest photo](when-a-leaf-tip-falls-outside-the-harvest-photo.md) |
 | 7 Dec 2026 | 28–29 Nov 2026 thesis revisions | [When can I call a transpiration estimate independently checked?](what-changed-in-my-thesis-after-reading-kool.md) |
 | 7 Dec 2026 | 22 Sep 2026 laboratory check | [What did six readings tell me about my L2 pot scale?](revisiting-the-l2-reference-mass-check.md) |
 | 20 Oct 2026 | Early HX711 configuration through 22 Sep 2026 | [From HX711 to ADS1256: learning what a mass reading means](from-hx711-to-ads1256.md) |
