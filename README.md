@@ -12,6 +12,7 @@ For a short exercise using only the Python standard library, try the [valid zero
 
 ## Recent entries
 
+- **7 December 2026** · Can peat store more water at the same water potential? How do I account for drainage when both the pot and tank are weighed? How well does a daily transpiration estimate transfer to a new trial? [Start with the peat water-retention study](journal/when-the-substrate-changes-its-water-storage.md)
 - **7 December 2026** · Can three pots close a water balance? Which events should I mark before smoothing a scale record? What do more camera views add to a lettuce weight estimate? [Start with the three-pot comparison](journal/can-three-pots-close-a-water-balance.md)
 - **7 December 2026** · Can a constant load appear to lose water as a scale warms? How much does a depth image add to a lettuce weight estimate? What share of daily water loss occurs in the dark? [Start with the constant-load test](journal/when-a-constant-load-appears-to-lose-water.md)
 - **7 December 2026** · What does 0.065 mm mean on a particular pot scale? What happens to a lettuce outline against pale sand? Can an evaporation coefficient fitted in one season predict water loss in another? [Read the three literature notes](journal/README.md#literature-and-methods-readings)

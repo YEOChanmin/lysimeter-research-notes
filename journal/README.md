@@ -42,6 +42,9 @@ For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads
 
 | Written / published | Entry | Scope |
 | --- | --- | --- |
+| 7 Dec 2026 / 7 Dec 2026 | [Can a pot hold more water at the same water potential?](when-the-substrate-changes-its-water-storage.md) | Cannavo, Hafdhi and Michel (2011). Reading changes in peat water retention at a fixed water potential alongside changes in unplanted pots. |
+| 7 Dec 2026 / 7 Dec 2026 | [When drainage moves between two scales](when-drainage-moves-between-two-scales.md) | Ruiz-Peñalver et al. (2015). Interpreting calibration residuals and accounting for drainage that moves from the pot to a weighed tank. |
+| 7 Dec 2026 / 7 Dec 2026 | [Does a daily transpiration model transfer to another trial?](does-a-daily-transpiration-model-transfer-to-another-trial.md) | Friedman et al. (2026). Comparing cross-validation with predictions of daily transpiration in held-out experiments. |
 | 7 Dec 2026 / 7 Dec 2026 | [Can three pots close a water balance?](can-three-pots-close-a-water-balance.md) | Kool et al. (2014). Testing whether independent measurements of evaporation and transpiration add up to total water loss. |
 | 7 Dec 2026 / 7 Dec 2026 | [What should I mark before smoothing a lysimeter record?](what-to-mark-before-smoothing-a-lysimeter-record.md) | Hannes et al. (2015). How field records and filtering thresholds affect cumulative precipitation from weighing lysimeters. |
 | 7 Dec 2026 / 7 Dec 2026 | [What do more camera views add to a lettuce weight estimate?](what-more-camera-views-add-to-a-lettuce-weight-estimate.md) | Chen et al. (2023). Comparing fresh-mass prediction from a single projected area and from reconstructed surfaces. |
