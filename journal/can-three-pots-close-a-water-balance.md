@@ -27,3 +27,5 @@ A planted pot used to compare scale electronics serves a separate instrument che
 ## A test that could fail
 
 I would start with intervals for which irrigation, drainage and handling are documented. I would calculate the signed difference between the sum of the two reference losses and ET from the uncovered planted pot, then compare periods with similar and dissimilar shade or moisture. When ET is close to scale uncertainty, I would keep the residual in grams before trying to express it as a percentage. The residual can flag a disagreement worth investigating. Each component still needs its own evidence.
+
+On 7 December I revisited the November thesis revisions that followed this reading. I traced why the covered pot could supply a transpiration estimate but could not independently check that same estimate. [How I revised the claim in Chapter 2](what-changed-in-my-thesis-after-reading-kool.md)
