@@ -42,6 +42,9 @@ For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads
 
 | Written / published | Entry | Scope |
 | --- | --- | --- |
+| 7 Dec 2026 / 7 Dec 2026 | [When a constant load appears to lose water](when-a-constant-load-appears-to-lose-water.md) | Abhiram (2022). Why temperature correction can lower overall error while increasing the largest positive error. |
+| 7 Dec 2026 / 7 Dec 2026 | [What does depth add to a lettuce fresh-weight estimate?](what-depth-adds-to-a-lettuce-fresh-weight-estimate.md) | Lin et al. (2022). Comparing the gains from depth images and canopy geometry against measured shoot fresh weight. |
+| 7 Dec 2026 / 7 Dec 2026 | [How much water does lettuce lose in the dark?](how-much-water-does-lettuce-lose-in-the-dark.md) | Garrido-Ruiz et al. (2026). Converting an hourly night-to-day ET ratio into an illustrative share of daily water loss. |
 | 6 Dec 2026 / 7 Dec 2026 | [What does an HX711 uncertainty of 0.065 mm mean?](what-does-an-hx711-uncertainty-in-millimetres-mean.md) | Reis et al. (2026). Checking the mass-to-depth conversion and the two error reductions in Table 1. |
 | 6 Dec 2026 / 7 Dec 2026 | [When the background changes the measured area of a lettuce](when-the-background-changes-the-area-of-a-lettuce.md) | Valle et al. (2017). How the background and camera affect the projected area of the same lettuce. |
 | 6 Dec 2026 / 7 Dec 2026 | [When should I fit a Priestley–Taylor coefficient?](when-to-fit-a-priestley-taylor-coefficient.md) | Gao et al. (2024). Distinguishing a coefficient fitted in one tomato season from evapotranspiration predictions in four later seasons. |

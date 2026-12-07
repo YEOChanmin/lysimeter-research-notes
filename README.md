@@ -12,6 +12,7 @@ For a short exercise using only the Python standard library, try the [valid zero
 
 ## Recent entries
 
+- **7 December 2026** · Can a constant load appear to lose water as a scale warms? How much does a depth image add to a lettuce weight estimate? What share of daily water loss occurs in the dark? [Start with the constant-load test](journal/when-a-constant-load-appears-to-lose-water.md)
 - **7 December 2026** · What does 0.065 mm mean on a particular pot scale? What happens to a lettuce outline against pale sand? Can an evaporation coefficient fitted in one season predict water loss in another? [Read the three literature notes](journal/README.md#literature-and-methods-readings)
 - **6 December 2026** · How deep is 12 g of water spread over a pot? Why can a lettuce camera show a close fit and still miss the area by 21.59% on average? What would I need to measure to estimate evaporation under an LED? [Start with the 12 g water-depth calculation](journal/checking-the-depth-behind-a-lysimeter-mass.md)
 - **5 December 2026** · Can a pot scale resolve a seedling's water loss? How much leaf area does an overhead photograph show as a plant grows? Which light source does a lux conversion assume? [Start with the note on weighing a seedling](journal/can-a-pot-scale-resolve-a-seedlings-water-loss.md)
