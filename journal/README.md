@@ -1,6 +1,6 @@
 # Research journal
 
-Entries connect design intentions with field evidence. Field entries are dated by the events or records discussed. Other tables indicate writing and publication dates where recorded. This index was reviewed on 6 December 2026.
+Entries connect design intentions with field evidence. Field entries are dated by the events or records discussed. Other tables indicate writing and publication dates where recorded. This index was reviewed on 7 December 2026.
 
 For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads1256.md) from an unexpected zero to a calibration decision. To see how I read a published method alongside my own measurements, start with the [literature and methods readings](#literature-and-methods-readings).
 
@@ -42,6 +42,9 @@ For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads
 
 | Written / published | Entry | Scope |
 | --- | --- | --- |
+| 6 Dec 2026 / 7 Dec 2026 | [What does an HX711 uncertainty of 0.065 mm mean?](what-does-an-hx711-uncertainty-in-millimetres-mean.md) | Reis et al. (2026). Checking the mass-to-depth conversion and the two error reductions in Table 1. |
+| 6 Dec 2026 / 7 Dec 2026 | [When the background changes the measured area of a lettuce](when-the-background-changes-the-area-of-a-lettuce.md) | Valle et al. (2017). How the background and camera affect the projected area of the same lettuce. |
+| 6 Dec 2026 / 7 Dec 2026 | [When should I fit a Priestley–Taylor coefficient?](when-to-fit-a-priestley-taylor-coefficient.md) | Gao et al. (2024). Distinguishing a coefficient fitted in one tomato season from evapotranspiration predictions in four later seasons. |
 | 5 Dec 2026 / 6 Dec 2026 | [What water depth does a 12 g change represent?](checking-the-depth-behind-a-lysimeter-mass.md) | Misra, Padhi and Payero (2011). Converting a 12 g load-cell deviation to water depth and checking a tenfold discrepancy. |
 | 5 Dec 2026 / 6 Dec 2026 | [What can eighteen views measure on a head of lettuce?](what-eighteen-views-can-measure-on-a-lettuce.md) | Hu et al. (2018). Why a high R² for projected lettuce area can coexist with a large percentage error. |
 | 5 Dec 2026 / 6 Dec 2026 | [What energy belongs in a Priestley–Taylor estimate?](what-energy-belongs-in-a-priestley-taylor-estimate.md) | Priestley and Taylor (1972). Where the coefficient 1.26 comes from and which energy measurements Equation 14 requires. |

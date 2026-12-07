@@ -1,6 +1,6 @@
 # Repository Contents
 
-**Documentation guide updated:** 6 December 2026. This is a selected research notebook, not an operational deployment package.
+**Documentation guide updated:** 7 December 2026. This is a selected research notebook, not an operational deployment package.
 
 ## Where to start
 
@@ -23,7 +23,7 @@
 | Definitions and comparison windows | [Three journal entries](../journal/README.md#measurement-definitions-and-comparison-windows) | Measurement definitions and invented layouts, reference readings and rolling windows |
 | Analysis input provenance | [From archive to analysis input](../journal/from-an-archived-file-to-a-traceable-analysis-input.md) | Entirely invented files with checked checksums and explicit interpretation steps |
 | Cycle changeover and analysis preparation | [Five linked journal entries](../journal/README.md#cycle-changeover-and-analysis-preparation) | Date-level field record, method and selection decisions, and fictional worked examples |
-| Literature and methods | [Literature reading index](../journal/README.md#literature-and-methods-readings) | Nine readings cover pot weighing, camera estimates of leaf area, and the light and energy measurements used in transpiration and evaporation models. The earlier Evett note records its own review status. |
+| Literature and methods | [Literature reading index](../journal/README.md#literature-and-methods-readings) | Twelve readings cover pot weighing, camera estimates of leaf area, and the light and energy measurements used in transpiration and evaporation models. The earlier Evett note records its own review status. |
 | Drainage interpretation | [When drainage changes the meaning of a mass increase](../journal/when-drainage-changes-a-mass-increase.md) | Entirely invented numerical cases; researcher review pending; no field validation |
 | Reference roles | [Three-role reference setup](../journal/2026-10-23-three-role-reference-setup.md) | Design revision; field validation is not established by the note |
 | Measurement selection | [Sensor readiness and research data](../journal/2026-10-23-from-sensor-ready-to-research-data.md) | Initialization, receipt, measurement checks and selection are separate claims |
