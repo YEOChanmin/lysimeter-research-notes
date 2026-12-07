@@ -28,3 +28,5 @@ The discussion on p. 117 associates **±12 g** with **0.027 mm** over a soil sur
 I would retain the measured mass change in grams beside the chosen area, its physical meaning and the resulting depth. Pot surface area can answer a water-balance question. Leaf area answers a different question about water use per unit of foliage. I would name the denominator before comparing two plants.
 
 For a local check, I would reserve an independent loading and unloading sequence near the working mass of each pot. I would report the signed error and the largest absolute error on that sequence, then try gradual removals and a stable reference load over the reporting interval. I would specify the smallest loss that matters before evaluating those records. The field I would copy into my notebook from this paper is the error in grams at each known load. The depth threshold for my setup still has to be established.
+
+On 7 December 2026 I checked the loading history behind six earlier L2 readings. The available record supports a signed difference at one nominal mass per channel. [What the six readings showed](revisiting-the-l2-reference-mass-check.md)

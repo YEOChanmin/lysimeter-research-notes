@@ -28,3 +28,5 @@ The text reports a 65.97% reduction in repeatability error. Using the CR1000 loa
 ## A paired test for a pot scale
 
 I would first specify the smallest water loss that matters over a chosen interval. With an HX711 and an ADS1256, I would apply the same reference increments around the normal pot load, record ascending and descending steps, and repeat after a restart. For each readout I would retain signed residuals in grams by reference mass, direction and run. A stable offset may cancel between two endpoints, while a changing offset can look like water loss. An independent run with known mass changes would tell me whether my expected loss is distinguishable at that interval. I would report depth only alongside the measured area and the reason for choosing it. The paper gives me a test design. The accuracy of either readout in my pots remains an open question.
+
+On 7 December 2026 I revisited an L2 record in which the two ADS1256 channels carried different reference masses. I traced what their spreads could tell me about that check. [The L2 follow-up](revisiting-the-l2-reference-mass-check.md)
