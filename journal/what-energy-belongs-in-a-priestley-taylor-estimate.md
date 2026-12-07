@@ -30,3 +30,7 @@ Take a **hypothetical** hour with Rₙ = 120 W m⁻², G = 20 W m⁻² and s/(s 
 I would first name the model target and draw the area over which energy and water are counted. A sealed planted pot may support an estimate of transpiration. A saturated wet reference or an uncovered pot has a different evaporating surface. I would keep the mass change in grams, account for irrigation and drainage, and document the area used to convert it to depth. I would compare only intervals with a defensible net-radiation and storage estimate at that same boundary. A lamp schedule, fan setting or exposed pot wall could give two apparently similar hours different energy budgets.
 
 I would retain 1.26 as a prespecified benchmark, report signed errors by lighting period, and reserve different days for evaluation if I tried a local coefficient. Where the energy terms cannot be estimated, I would leave the model comparison open and report the light observation in its own units. That decision preserves what the pot scale and the light sensor actually measured.
+
+## Follow-up recorded on 7 December 2026
+
+I used measured PPFD to estimate absorbed light energy for the first-cycle recalculation. Longwave exchange remained unmeasured. The Priestley–Taylor total moved closer to the observed water loss across the cycle, while agreement from day to day remained weak. [How the recalculation changed the manuscript](what-changed-when-i-replaced-the-lux-conversion.md)
