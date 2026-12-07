@@ -42,6 +42,9 @@ For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads
 
 | Written / published | Entry | Scope |
 | --- | --- | --- |
+| 7 Dec 2026 / 7 Dec 2026 | [Can three pots close a water balance?](can-three-pots-close-a-water-balance.md) | Kool et al. (2014). Testing whether independent measurements of evaporation and transpiration add up to total water loss. |
+| 7 Dec 2026 / 7 Dec 2026 | [What should I mark before smoothing a lysimeter record?](what-to-mark-before-smoothing-a-lysimeter-record.md) | Hannes et al. (2015). How field records and filtering thresholds affect cumulative precipitation from weighing lysimeters. |
+| 7 Dec 2026 / 7 Dec 2026 | [What do more camera views add to a lettuce weight estimate?](what-more-camera-views-add-to-a-lettuce-weight-estimate.md) | Chen et al. (2023). Comparing fresh-mass prediction from a single projected area and from reconstructed surfaces. |
 | 7 Dec 2026 / 7 Dec 2026 | [When a constant load appears to lose water](when-a-constant-load-appears-to-lose-water.md) | Abhiram (2022). Why temperature correction can lower overall error while increasing the largest positive error. |
 | 7 Dec 2026 / 7 Dec 2026 | [What does depth add to a lettuce fresh-weight estimate?](what-depth-adds-to-a-lettuce-fresh-weight-estimate.md) | Lin et al. (2022). Comparing the gains from depth images and canopy geometry against measured shoot fresh weight. |
 | 7 Dec 2026 / 7 Dec 2026 | [How much water does lettuce lose in the dark?](how-much-water-does-lettuce-lose-in-the-dark.md) | Garrido-Ruiz et al. (2026). Converting an hourly night-to-day ET ratio into an illustrative share of daily water loss. |
