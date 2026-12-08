@@ -10,6 +10,11 @@ A weighing lysimeter tracks changes in mass as water enters or leaves a growing 
 
 For a short exercise using only the Python standard library, try the [valid zero and missing data example](examples/valid-zero-missing-invalid/README.md). Its six invented observations show why choosing the denominator matters.
 
+## How the evidence changed my analysis
+
+- When I replaced the fixed lux conversion with light measurements above each unit, both models came closer to the total water loss measured over the first lettuce cycle. Day-to-day agreement remained weak. [Recalculating evapotranspiration with measured PPFD](journal/what-changed-when-i-replaced-the-lux-conversion.md)
+- A leaf tip fell outside the harvest photo, so I recorded the visible leaf area as a lower bound. For that plant, the ratio of overhead canopy area to harvest leaf area was therefore an upper bound with respect to clipping. [How I used the photo with the missing leaf tip](journal/when-a-leaf-tip-falls-outside-the-harvest-photo.md)
+
 ## Recent entries
 
 - **7 December 2026** · Can peat store more water at the same water potential? How do I account for drainage when both the pot and tank are weighed? How well does a daily transpiration estimate transfer to a new trial? [Start with the peat water-retention study](journal/when-the-substrate-changes-its-water-storage.md)
