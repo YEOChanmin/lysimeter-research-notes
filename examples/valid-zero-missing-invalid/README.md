@@ -2,7 +2,7 @@
 
 **Prepared:** 21 October 2026  
 **Published:** 22 October 2026  
-**Status:** Published synthetic teaching example; researcher review pending  
+**Status:** Author review completed on 8 December 2026.\
 **Data:** Entirely synthetic, in arbitrary demonstration units
 
 ## The question
@@ -54,6 +54,6 @@ The local run produced the expected counts and means. Two consecutive runs produ
 
 This example demonstrates arithmetic and representation for chosen inputs. It does not validate acquisition hardware, operational software, imputation methods, field reliability or sensor accuracy. A failed database query is also distinct from a missing observation, but query handling is outside this example.
 
-AI assisted with the code and English draft. Researcher review of the interpretation and final wording remains pending.
+AI assisted with the code and English draft. I confirmed the interpretation used here. The valid zero counts toward the mean of 2. Missing observations and invalid readings keep their distinct labels when excluded from that mean. The mean of 1 illustrates what happens when all three excluded rows are filled with zero and counted in the denominator.
 
 [Notebook home](../../README.md) · [Evidence and limitations](../../methods/evidence-and-limitations.md)
