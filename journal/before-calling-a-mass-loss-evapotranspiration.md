@@ -5,7 +5,7 @@
 **Category:** Literature / measurement interpretation  
 **Evidence status:** A focused methods reading. Paper findings, my interpretation and proposed checks are distinguished below. No new experimental data are released.  
 **Source check:** Cited passages, Table 1 and Figure 3 were checked directly in the publisher PDF supplied for review. This is a focused reading, not an exhaustive assessment of the study.  
-**Interpretation review:** Researcher review pending.
+**Interpretation review:** On 8 December 2026, I confirmed the three interpretations below.
 
 ## My question
 
@@ -30,7 +30,7 @@ The locations above refer to the [article](https://www.sciencedirect.com/science
 
 ## My interpretation: identify the assembly before naming the process
 
-C2 makes the physical boundary the first question I would ask. For a future pot record, I would draw what the scale actually supports: pot, growing medium, plant, tubing and any supported collection vessel. I would then identify which transfers cross that boundary. A label such as “drainage” is not enough to specify the sign or timing of its effect on that scale.
+C2 changes how I would read a drop in pot mass. I would first check whether I was looking at the pot channel alone or the sum of the pot and drainage-container channels. If water leaves the pot and all of it reaches the weighed container, that transfer reduces the pot reading while leaving the combined mass unchanged.
 
 This connects to my earlier note, but it does not establish the current arrangement or performance of my hardware. I would need the actual installation and handling record for the interval being analysed. I should not choose a correction merely because a trace resembles an example in a paper.
 
@@ -38,13 +38,13 @@ This connects to my earlier note, but it does not establish the current arrangem
 
 C4 and C6 help me separate two questions: did the processing account for its components consistently, and how well does the resulting estimate represent the physical process? The paper itself makes this distinction; it is not a new finding of my notebook.
 
-For my system, I would ask whether two calculations share the same mass record, calibration or event decisions. Agreement could then coexist with a shared error. Before making a performance claim, I would need a justified reference, an uncertainty assessment and an explicit comparison interval. A separate comparison can also share some inputs, so I would document those dependencies rather than treat the word “independent” as a guarantee. I have read the paper's description of its accuracy-evaluation approach; I have not reproduced that evaluation or assessed all of its supporting studies.
+If two ET calculations use the same mass record and calibration, agreement helps me check the arithmetic and how I accounted for events. Both estimates can still carry the same error. To assess how accurately they represent ET, I would compare them with a separate reference over a specified interval and document the uncertainty and any inputs they share. My review of the authors' accuracy evaluation covers their description in Section 3.2.2.
 
 ## My interpretation: preserve the decision behind a correction
 
 C3 and C5 lead me to a documentation question: could another reader reconstruct why I classified an interval and how that choice affected the calculation?
 
-For a future analysis, I would keep the original observations separate from derived values and record the event source, interval, reason, reviewer and later corrections. The existing [change-and-exclusion ledger](../templates/change-and-exclusion-ledger.md) is a starting point for recording those decisions. Using it would not itself validate a classification. An event flag, a numerical adjustment and exclusion from a particular analysis are different decisions.
+For a sudden change in mass, I would compare its timestamp with the field log and preserve the original reading. I would record why I flagged the event and, separately, why I adjusted a value or excluded an interval from a particular analysis. The ledger has room for the evidence source, the interval, the reviewer and any later revision. [Change-and-exclusion ledger](../templates/change-and-exclusion-ledger.md)
 
 When evidence cannot distinguish possible causes, I would retain that uncertainty rather than assign a definite ET interpretation. This is a proposed approach; no current research interval has been corrected or excluded for this note.
 
@@ -65,6 +65,6 @@ My immediate output is a set of questions for a defensible analysis, rather than
 
 The paper citation and stable source links appear above; all summaries are in original wording. No paper PDF, figure, dataset or spreadsheet is redistributed. This is a selective reading of the cited passages, not an exhaustive review of the study or a comparison of all available processing methods.
 
-My professor established the overall research direction. I developed the detailed system with AI assistance; AI also assisted with preparing this note and checking source locations. The first-person interpretation is proposed wording for researcher review. See the [contribution statement](../docs/MY_CONTRIBUTIONS.md).
+My professor established the overall research direction. I developed the detailed system with AI assistance. AI also assisted with drafting this note and checking source locations. [Contribution statement](../docs/MY_CONTRIBUTIONS.md)
 
 [Research journal](README.md) · [Home](../README.md)
