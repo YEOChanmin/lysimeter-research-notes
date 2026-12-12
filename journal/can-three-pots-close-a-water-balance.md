@@ -20,7 +20,7 @@ In the barley entry (no. 1), E came from a microlysimeter, ET from a water balan
 | --- | --- | --- |
 | Planted, uncovered | Change in the combined mass on the scale | Total ET over an interval with accounted irrigation, drainage and other changes in mass. |
 | Planted, surface sealed | Change in the mass of the covered assembly | A proxy for T under cover. Check residual evaporation, leaks and any effect of the cover on water status or growth. |
-| Unplanted coir | Change in the mass of exposed substrate and water | E for this pot. Transfer to a planted pot depends on shade, exposed wet area, substrate moisture and root uptake. |
+| Unplanted coir | Change in the mass of exposed substrate and water | E for this pot. Transfer to a planted pot depends on shade, exposed wet area, substrate moisture and root uptake. [Root volume and water retention in peat](when-the-substrate-changes-its-water-storage.md#where-did-the-pore-space-go) |
 
 A planted pot used to compare scale electronics serves a separate instrument check. I would compare the combined water loss from the two reference pots with ET from the uncovered planted pot. Even close agreement could conceal offsetting errors in the evaporation and transpiration estimates. Comparing their sum requires matched time intervals and a common mass or area basis. [Under-canopy evaporation, section 3](https://doi.org/10.1016/j.agrformet.2013.09.003)
 

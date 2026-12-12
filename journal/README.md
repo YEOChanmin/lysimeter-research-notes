@@ -42,7 +42,7 @@ For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads
 
 | Written / published | Entry | Scope |
 | --- | --- | --- |
-| 7 Dec 2026 / 7 Dec 2026 | [Can a pot hold more water at the same water potential?](when-the-substrate-changes-its-water-storage.md) | Cannavo, Hafdhi and Michel (2011). Reading changes in peat water retention at a fixed water potential alongside changes in unplanted pots. |
+| 7 Dec 2026 / 7 Dec 2026 | [Can a pot hold more water at the same water potential?](when-the-substrate-changes-its-water-storage.md) | Cannavo, Hafdhi and Michel (2011). Reading changes in peat water retention at a fixed water potential alongside changes in unplanted pots. [12 Dec update on root volume and porosity](when-the-substrate-changes-its-water-storage.md#where-did-the-pore-space-go) |
 | 7 Dec 2026 / 7 Dec 2026 | [When drainage moves between two scales](when-drainage-moves-between-two-scales.md) | Ruiz-Peñalver et al. (2015). Interpreting calibration residuals and accounting for drainage that moves from the pot to a weighed tank. |
 | 7 Dec 2026 / 7 Dec 2026 | [Does a daily transpiration model transfer to another trial?](does-a-daily-transpiration-model-transfer-to-another-trial.md) | Friedman et al. (2026). Comparing cross-validation with predictions of daily transpiration in held-out experiments. |
 | 7 Dec 2026 / 7 Dec 2026 | [Can three pots close a water balance?](can-three-pots-close-a-water-balance.md) | Kool et al. (2014). Testing whether independent measurements of evaporation and transpiration add up to total water loss. |
@@ -101,7 +101,7 @@ The [blank change-and-exclusion ledger](../templates/change-and-exclusion-ledger
 | 7 Dec 2026 | 30 Nov–7 Dec 2026 light-input recalculation and manuscript revision | [What changed when I replaced the lux conversion?](what-changed-when-i-replaced-the-lux-conversion.md) |
 | 7 Dec 2026 | 3–4 Dec 2026 harvest and image analysis | [When a leaf tip falls outside the harvest photo](when-a-leaf-tip-falls-outside-the-harvest-photo.md) |
 | 7 Dec 2026 | 28–29 Nov 2026 thesis revisions | [When can I call a transpiration estimate independently checked?](what-changed-in-my-thesis-after-reading-kool.md) |
-| 7 Dec 2026 | 22 Sep 2026 laboratory check | [What did six readings tell me about my L2 pot scale?](revisiting-the-l2-reference-mass-check.md) |
+| 7 Dec 2026 | 22 Sep 2026 laboratory check | [What did six readings tell me about my L2 pot scale?](revisiting-the-l2-reference-mass-check.md) / [12 Dec update on the stepped-load test](revisiting-the-l2-reference-mass-check.md#a-december-test-with-a-known-change-in-load) |
 | 20 Oct 2026 | Early HX711 configuration through 22 Sep 2026 | [From HX711 to ADS1256: learning what a mass reading means](from-hx711-to-ads1256.md) |
 
 ## Writing the next entry
