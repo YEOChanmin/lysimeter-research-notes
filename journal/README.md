@@ -73,7 +73,7 @@ For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads
 | --- | --- | --- |
 | 23 Oct 2026 / 23 Oct 2026 | [Keeping cloud and local research views interpretable](2026-10-23-cloud-and-local-research-views.md) | Source, time, aggregation and missingness; fictional illustration, no new experimental measurements |
 | 23 Oct 2026 / 23 Oct 2026 | [From a sensor-ready flag to usable research data](2026-10-23-from-sensor-ready-to-research-data.md) | Saved-record interpretation and data-selection questions; no new measurements |
-| 21 Oct 2026 / 22 Oct 2026 | [From a supply event to evidence of delivery](from-supply-event-to-evidence-of-delivery.md) | Interpretation of existing public records; no new measurements |
+| 21 Oct 2026 / 22 Oct 2026 | [From a supply event to evidence of delivery](from-supply-event-to-evidence-of-delivery.md) | Author confirmed the three interpretations on 19 Dec 2026. The review added no new measurements. |
 
 ## Mass-balance interpretation
 

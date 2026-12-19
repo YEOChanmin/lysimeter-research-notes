@@ -3,8 +3,9 @@
 **Drafted:** 21 October 2026  
 **Published:** 22 October 2026  
 **Category:** Evidence interpretation  
-**Status:** Published interpretation note; researcher review pending  
-**Basis:** Public notebook entries linked below; no new measurements or operational checks.
+**Interpretation review:** On 19 December 2026, I confirmed the three interpretations below.
+
+This note draws on the public records linked below. The review added no measurements or operational checks.
 
 ## My question
 
@@ -33,13 +34,13 @@ These are summaries of previously published records. I did not repeat those obse
 
 The measurement row describes an evidence category, not a new result from this system. These distinctions follow the public [evidence guide](../methods/evidence-and-limitations.md) and [measurement notes](../methods/measurement-and-quality.md).
 
-## How I would write the conclusion
+## How I report a supply event
 
-For this note, I propose a writing rule: name the evidence, such as “the device reported completion” or “field observation recorded inflow and stopping.” Volume from nominal flow and duration should remain labelled as accounted volume, with its assumption visible.
+1. **Device reports and physical delivery.** I describe what the device reported, such as command acceptance, completion or an OFF state. To say that flow started or stopped, I need a field observation or measurement that supports that claim for the same event.
+2. **Calculated and measured volume.** I label pulse duration multiplied by nominal flow rate as *accounted volume* and state the assumed rate. I reserve *measured delivery* for a direct measurement with a documented method and conditions.
+3. **Disturbances and analysis decisions.** I keep the event and the intervention in the ledger, then decide separately whether to include the affected mass interval in an analysis. A backup comparison can confirm that selected records match. It cannot establish physical delivery or the completeness of a full day's records.
 
-Backup evidence also needs its own description. A successful comparison of selected records does not establish a complete full-day backup. A stored supply event does not itself establish physical delivery.
-
-This is a writing and interpretation principle. It does not demonstrate that every current software path enforces these distinctions.
+These principles guide how I interpret the records. Whether the software enforces them in every case remains open.
 
 ## Limitations and next questions
 
@@ -49,6 +50,6 @@ This note adds no numerical analysis, new experimental evidence or current-opera
 - How should an intervention remain visible when a later analysis selects comparable measurement intervals?
 - What additional evidence would justify replacing an accounted-volume statement with a measured-delivery statement?
 
-**Writing support:** AI assisted drafting and wording. Researcher review of the interpretation, sources and final wording remains pending.
+**Writing support:** AI assisted with drafting and wording. My review covered the three interpretations above.
 
 [Journal index](README.md) · [Home](../README.md)
