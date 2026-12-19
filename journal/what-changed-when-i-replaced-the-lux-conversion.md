@@ -18,4 +18,6 @@ On 7 December I revised the methods and the account of the first cycle. I remove
 
 [Thimijan and Heins on converting light measurements](https://doi.org/10.21273/HORTSCI.18.6.818) · [FAO-56 on the components of net radiation](https://www.fao.org/4/x0490e/x0490e07.htm)
 
+[Gao et al. on comparing daily errors by growth stage](when-to-fit-a-priestley-taylor-coefficient.md#which-model-would-i-choose-just-after-planting)
+
 [Research journal](README.md)
