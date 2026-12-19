@@ -2,7 +2,7 @@
 
 **Drafted:** 24 October 2026  
 **Evidence status:** Research-process note based on saved project records and the public notes linked below. No new backup operation, restoration trial or experimental measurement was performed for this entry.  
-**Interpretation review:** Researcher review pending.
+**Interpretation review:** On 19 December 2026, I confirmed the three interpretations below.
 
 ## My question
 
@@ -37,6 +37,12 @@ I also need to distinguish a record's existence from its meaning. An installatio
 If a selected query returns no records, I should retain its scope and outcome. “No records returned by this query” differs from “the source contains no records,” and both differ from a measured zero. A failed query must remain a failure rather than becoming an apparently successful empty export.
 
 Likewise, preserving current documents does not necessarily preserve every earlier edit. If the source overwrites a value, copying its latest state cannot recover a history that the source no longer retains. I need to state which history was available instead of letting the word “backup” imply more.
+
+## Three interpretations I confirmed
+
+1. **File integrity, coverage and measurement quality.** Matching hashes tell me that the recovered files match the reference copies. I still need to check which observations the source captured and whether those measurements are suitable for my analysis.
+2. **Verification after a change.** When the backup software or the selection rules change, I check an archive created after the change against the intended source. I record the period, record types, software version, comparison method and what remains unverified.
+3. **Empty results and revision history.** I distinguish a measured zero, a successful query that returned no records, a confirmed absence of records at the source and a failed query. I also check which earlier versions survive and when each took effect.
 
 ## What I want the next verification record to say
 

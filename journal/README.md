@@ -91,7 +91,7 @@ For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads
 
 | Written | Entry | Scope |
 | --- | --- | --- |
-| 24 Oct 2026 | [What a recovered backup actually proves](2026-10-24-what-a-recovered-backup-proves.md) | Backup evidence boundaries; hypothetical inclusion example, no new operation |
+| 24 Oct 2026 | [What a recovered backup actually proves](2026-10-24-what-a-recovered-backup-proves.md) | Author confirmed three interpretations on 19 Dec 2026. The review involved no new backup or restoration trial. |
 | 24 Oct 2026 | [From a passing review to a traceable release](2026-10-24-from-review-to-traceable-release.md) | Historical revision-label case and illustrative trace; no new release |
 
 The [blank change-and-exclusion ledger](../templates/change-and-exclusion-ledger.md) supports the data-selection questions raised in these notes.
