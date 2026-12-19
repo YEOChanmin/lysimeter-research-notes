@@ -4,7 +4,7 @@
 **Published:** 28 October 2026  
 **Category:** Measurement interpretation  
 **Evidence status:** Method reasoning based on the sources and public notebook entries linked below. All numerical cases are invented. No new measurements, firmware application or field verification is reported.  
-**Interpretation review:** Researcher review pending.
+**Interpretation review:** On 19 December 2026, I confirmed the three interpretations below.
 
 ## My question
 
@@ -46,11 +46,9 @@ A small gain does not by itself demonstrate inadequate delivery. It also does no
 
 FAO's [Chapter 1, “Evapotranspiration” and “Determining evapotranspiration → Lysimeters”](https://www.fao.org/4/X0490E/x0490e04.htm) provides the broader distinction between evaporation, transpiration and measured balance terms. This note estimates neither process and does not validate their separation in the reference-pot design.
 
-For a future interpretation, my next questions are:
-
-- What load does each scale support, and which transfers cross that boundary?
-- Do the pot, collection and supply records cover compatible intervals and the same physical path?
-- Which interventions or missing records prevent a defensible comparison?
+1. **Define the weighing boundary.** I identify what each scale supports. Drainage reduces the mass on the pot scale when it leaves that boundary. If one scale supports both the pot and the collection vessel, the transfer alone leaves their combined mass unchanged.
+2. **Distinguish net gain from delivery.** Cases B and C both give a 40 g gain. That reading alone tells me neither how much water entered nor whether any drained. To estimate delivery, I also need to account for drainage, evapotranspiration and other mass exchanges over the same interval.
+3. **Check which event produced the drainage.** Before linking a gain in the collection vessel to a particular irrigation, I check the flow path, transit time, earlier irrigation, measurement intervals and any handling of the vessel or pot. Similar timestamps alone cannot establish the link.
 
 I can document those limits using the [change-and-exclusion ledger](../templates/change-and-exclusion-ledger.md), preserving original observations separately. Neither filling the ledger nor this example verifies firmware behaviour or scientific measurement performance.
 
@@ -58,6 +56,6 @@ I can document those limits using the [change-and-exclusion ledger](../templates
 
 Allen, R. G., Pereira, L. S., Raes, D., and Smith, M. (1998). *Crop evapotranspiration: Guidelines for computing crop water requirements*. FAO Irrigation and Drainage Paper 56. [Official publication and contents](https://www.fao.org/4/X0490E/x0490e00.htm). The specific source locations are linked above; the numerical table is my own constructed illustration, not a reproduction of a FAO example.
 
-My professor established the overall research direction. I developed the detailed system with AI assistance; AI also assisted with drafting and source checks for this note. Researcher review remains pending. See the [contribution statement](../docs/MY_CONTRIBUTIONS.md).
+My professor established the overall research direction. I developed the detailed system with AI assistance. AI also assisted with drafting and source checks for this note. My review covered the three interpretations above. See the [contribution statement](../docs/MY_CONTRIBUTIONS.md).
 
 [Research journal](README.md) · [Home](../README.md)

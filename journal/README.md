@@ -79,7 +79,7 @@ For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads
 
 | Written / published | Entry | Scope |
 | --- | --- | --- |
-| 27 Oct 2026 / 28 Oct 2026 | [When drainage changes the meaning of a mass increase](when-drainage-changes-a-mass-increase.md) | Weighing boundary and entirely invented cases; no new measurements or field verification |
+| 27 Oct 2026 / 28 Oct 2026 | [When drainage changes the meaning of a mass increase](when-drainage-changes-a-mass-increase.md) | Author confirmed the three interpretations on 19 Dec 2026. The examples use invented values and include no field verification. |
 
 ## Design revision notes
 

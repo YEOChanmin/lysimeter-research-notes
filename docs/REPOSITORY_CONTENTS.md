@@ -25,7 +25,7 @@
 | Cycle changeover and analysis preparation | [Field records and analysis decisions](../journal/README.md#cycle-changeover-and-analysis-preparation) | Dated observations, selection decisions and fictional worked examples |
 | Literature and methods | [Literature reading index](../journal/README.md#literature-and-methods-readings) | Notes on weighing, imaging, light, drainage and plant water loss. The index links each paper to my reading and any later updates. |
 | Research follow-ups | [Retrospectives](../journal/README.md#retrospectives) | How I checked the scale, revised a thesis claim, handled a clipped leaf and recalculated water loss using measured light. Each entry explains what remains open. |
-| Drainage interpretation | [When drainage changes the meaning of a mass increase](../journal/when-drainage-changes-a-mass-increase.md) | Entirely invented numerical cases; researcher review pending; no field validation |
+| Drainage interpretation | [When drainage changes the meaning of a mass increase](../journal/when-drainage-changes-a-mass-increase.md) | Author reviewed the interpretation on 19 Dec 2026. The cases illustrate weighing boundaries with invented values. No field validation is reported. |
 | Reference roles | [Three-role reference setup](../journal/2026-10-23-three-role-reference-setup.md) | Design revision; field validation is not established by the note |
 | Measurement selection | [Sensor readiness and research data](../journal/2026-10-23-from-sensor-ready-to-research-data.md) | Initialization, receipt, measurement checks and selection are separate claims |
 | Display interpretation | [Cloud and local views](../journal/2026-10-23-cloud-and-local-research-views.md) | Source, time and aggregation; figure uses fictional times |
