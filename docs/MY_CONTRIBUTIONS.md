@@ -2,7 +2,7 @@
 
 **Researcher:** Chanmin Yeo  
 **Context:** MSc research, PGIA, University of Peradeniya  
-**Updated:** 25 November 2026
+**Updated:** 19 December 2026
 
 ## The research question behind this notebook
 
@@ -31,6 +31,8 @@ This is my account of the division of work. The use of AI assistance is part of 
 | Field revisions | [Device-local supply and interface revisions](../journal/2026-10-19-field-revision.md) | Selected recorded observations and scoped reviews; not proof of long-term unattended reliability |
 | Measurement interpretation | [Measurement and quality notes](../methods/measurement-and-quality.md) | Calibration boundaries, interventions and missing-data meanings; not a completed analysis protocol |
 | Reproducible analysis | [L2 reference-mass worked example](../examples/l2-reference-mass-20260922/README.md) | Code, inputs and a figure for six transcribed reported readings; not raw telemetry or a full sensor validation |
+| Evapotranspiration modelling | [I recalculated first-cycle water loss using measured PPFD and lamp timing](../journal/what-changed-when-i-replaced-the-lux-conversion.md) | I withdrew my claim that vapour pressure deficit dominated the estimate. The model totals came closer to the measured total, but day-to-day agreement remained weak. |
+| Image analysis | [I paired overhead and harvest images of the same plant](../journal/when-a-leaf-tip-falls-outside-the-harvest-photo.md) | I averaged two views of the same set of leaves to avoid counting them twice. I kept the clipped harvest area as a lower bound on green leaf area for that plant. |
 
 These pages let readers inspect selected work from the project. They do not independently establish who performed every individual wiring, coding or experimental step. The role statement above distinguishes my overall responsibility from the support I received.
 

@@ -1,6 +1,6 @@
 # Repository Contents
 
-**Documentation guide updated:** 7 December 2026. This is a selected research notebook, not an operational deployment package.
+**Updated 19 December 2026** · This guide covers the public research notebook. The operational system is maintained separately.
 
 ## Where to start
 
@@ -19,11 +19,12 @@
 
 | Topic | Public material | Boundary |
 | --- | --- | --- |
-| Cycle closure and decisions | [Two new process notes](../journal/README.md#cycle-closure-and-decision-records) | Date-level status and a fictional event ledger; final experimental outcomes remain private |
-| Definitions and comparison windows | [Three journal entries](../journal/README.md#measurement-definitions-and-comparison-windows) | Measurement definitions and invented layouts, reference readings and rolling windows |
+| Cycle closure and decisions | [Closing a cycle and recording decisions](../journal/README.md#cycle-closure-and-decision-records) | Dated decisions and a fictional event ledger. Final experimental outcomes remain private. |
+| Definitions and comparison windows | [Measurement definitions and comparison windows](../journal/README.md#measurement-definitions-and-comparison-windows) | Measurement definitions and invented layouts, reference readings and rolling windows |
 | Analysis input provenance | [From archive to analysis input](../journal/from-an-archived-file-to-a-traceable-analysis-input.md) | Entirely invented files with checked checksums and explicit interpretation steps |
-| Cycle changeover and analysis preparation | [Five linked journal entries](../journal/README.md#cycle-changeover-and-analysis-preparation) | Date-level field record, method and selection decisions, and fictional worked examples |
-| Literature and methods | [Literature reading index](../journal/README.md#literature-and-methods-readings) | Twenty-one readings cover pot weighing and filtering, camera estimates of leaf area and shoot fresh weight, substrate water storage, drainage accounting, and the measurement and prediction of plant water loss. The earlier Evett note records its own review status. |
+| Cycle changeover and analysis preparation | [Field records and analysis decisions](../journal/README.md#cycle-changeover-and-analysis-preparation) | Dated observations, selection decisions and fictional worked examples |
+| Literature and methods | [Literature reading index](../journal/README.md#literature-and-methods-readings) | Notes on weighing, imaging, light, drainage and plant water loss. The index links each paper to my reading and any later updates. |
+| Research follow-ups | [Retrospectives](../journal/README.md#retrospectives) | How I checked the scale, revised a thesis claim, handled a clipped leaf and recalculated water loss using measured light. Each entry explains what remains open. |
 | Drainage interpretation | [When drainage changes the meaning of a mass increase](../journal/when-drainage-changes-a-mass-increase.md) | Entirely invented numerical cases; researcher review pending; no field validation |
 | Reference roles | [Three-role reference setup](../journal/2026-10-23-three-role-reference-setup.md) | Design revision; field validation is not established by the note |
 | Measurement selection | [Sensor readiness and research data](../journal/2026-10-23-from-sensor-ready-to-research-data.md) | Initialization, receipt, measurement checks and selection are separate claims |
