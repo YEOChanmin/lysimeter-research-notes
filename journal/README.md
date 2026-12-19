@@ -1,6 +1,6 @@
 # Research journal
 
-Entries connect design intentions with field evidence. Field entries are dated by the events or records discussed. Other tables indicate writing and publication dates where recorded. This index was reviewed on 7 December 2026.
+Entries connect design intentions with field evidence. Field entries are dated by the events or records discussed. Other tables indicate writing and publication dates where recorded. This index was reviewed on 19 December 2026.
 
 For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads1256.md) from an unexpected zero to a calibration decision. To see how I read a published method alongside my own measurements, start with the [literature and methods readings](#literature-and-methods-readings).
 
@@ -42,6 +42,7 @@ For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads
 
 | Written / published | Entry | Scope |
 | --- | --- | --- |
+| 18 Dec 2026 / 19 Dec 2026 | [Did the weighing error fall by 19.7% or 47.0%?](how-full-scale-changes-the-reported-weighing-error.md) | Mesquita et al. (2025). Comparing maximum errors in kilograms and as a percentage of full scale, then choosing a test mass for a given water depth. |
 | 16 Dec 2026 / 19 Dec 2026 | [Did the lamps run for all 16 hours?](did-the-lamps-run-for-all-16-hours.md) | Both et al. (2015). Separating photoperiod from lamp operating time and checking how missing minutes affect a light integral. |
 | 7 Dec 2026 / 7 Dec 2026 | [Can a pot hold more water at the same water potential?](when-the-substrate-changes-its-water-storage.md) | Cannavo, Hafdhi and Michel (2011). Reading changes in peat water retention at a fixed water potential alongside changes in unplanted pots. [12 Dec update on root volume and porosity](when-the-substrate-changes-its-water-storage.md#where-did-the-pore-space-go) |
 | 7 Dec 2026 / 7 Dec 2026 | [When drainage moves between two scales](when-drainage-moves-between-two-scales.md) | Ruiz-Peñalver et al. (2015). Interpreting calibration residuals and accounting for drainage that moves from the pot to a weighed tank. |
