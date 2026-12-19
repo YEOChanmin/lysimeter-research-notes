@@ -42,6 +42,7 @@ For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads
 
 | Written / published | Entry | Scope |
 | --- | --- | --- |
+| 16 Dec 2026 / 19 Dec 2026 | [Did the lamps run for all 16 hours?](did-the-lamps-run-for-all-16-hours.md) | Both et al. (2015). Separating photoperiod from lamp operating time and checking how missing minutes affect a light integral. |
 | 7 Dec 2026 / 7 Dec 2026 | [Can a pot hold more water at the same water potential?](when-the-substrate-changes-its-water-storage.md) | Cannavo, Hafdhi and Michel (2011). Reading changes in peat water retention at a fixed water potential alongside changes in unplanted pots. [12 Dec update on root volume and porosity](when-the-substrate-changes-its-water-storage.md#where-did-the-pore-space-go) |
 | 7 Dec 2026 / 7 Dec 2026 | [When drainage moves between two scales](when-drainage-moves-between-two-scales.md) | Ruiz-Peñalver et al. (2015). Interpreting calibration residuals and accounting for drainage that moves from the pot to a weighed tank. |
 | 7 Dec 2026 / 7 Dec 2026 | [Does a daily transpiration model transfer to another trial?](does-a-daily-transpiration-model-transfer-to-another-trial.md) | Friedman et al. (2026). Comparing cross-validation with predictions of daily transpiration in held-out experiments. |

@@ -33,3 +33,5 @@ The evaluation would report signed bias and absolute error in µmol m⁻² s⁻�
 ## Follow-up recorded on 7 December 2026
 
 In my first lettuce cycle I used a lamp-on PPFD measurement at each unit to set the light level, then used minute-by-minute lux readings to estimate how long the lamps were on. I reran the same days to see how that change affected daily water-loss estimates. [What changed when I replaced the lux conversion?](what-changed-when-i-replaced-the-lux-conversion.md)
+
+[Both et al. on measuring light at canopy height and recording lamp operating time](did-the-lamps-run-for-all-16-hours.md#where-was-the-sensor)
