@@ -23,3 +23,5 @@ For example, the unplanted pot measures evaporation from exposed substrate. Usin
 Take an invented interval with a total loss of 10 g. Suppose evaporation accounts for 3 g and transpiration for 7 g. Estimates of 5 g and 5 g would recover the 10 g total exactly. Evaporation would be 2 g high and transpiration 2 g low. The sum hides both errors.
 
 The decision now recorded in Chapter 2 is to report agreement with total ET as a consistency check, identify the assumptions used to reach that sum, and reserve a claim about the accuracy of T for a comparison with a separate reference. This follow-up documents the manuscript revision. The 10 g example is illustrative.
+
+In December I returned to the 10 g example. This time I held the covered-pot comparison fixed and changed the evaporation assumption. [What changed when I estimated transpiration by subtraction?](what-changed-when-i-estimated-transpiration-by-subtraction.md)

@@ -100,6 +100,7 @@ The [blank change-and-exclusion ledger](../templates/change-and-exclusion-ledger
 
 | Written | Development period | Entry |
 | --- | --- | --- |
+| 20 Dec 2026 | 9–11 Dec 2026 change to the E/T calculation and second-cycle reanalysis | [What changed when I estimated transpiration by subtraction?](what-changed-when-i-estimated-transpiration-by-subtraction.md) |
 | 7 Dec 2026 | 30 Nov–7 Dec 2026 light-input recalculation and manuscript revision | [What changed when I replaced the lux conversion?](what-changed-when-i-replaced-the-lux-conversion.md) |
 | 7 Dec 2026 | 3–4 Dec 2026 harvest and image analysis | [When a leaf tip falls outside the harvest photo](when-a-leaf-tip-falls-outside-the-harvest-photo.md) |
 | 7 Dec 2026 | 28–29 Nov 2026 thesis revisions | [When can I call a transpiration estimate independently checked?](what-changed-in-my-thesis-after-reading-kool.md) |
