@@ -1,6 +1,6 @@
 # Research journal
 
-Entries connect design intentions with field evidence. Field entries are dated by the events or records discussed. Other tables indicate writing and publication dates where recorded. This index was reviewed on 19 December 2026.
+Entries connect design intentions with field evidence. Field entries are dated by the events or records discussed. Other tables indicate writing and publication dates where recorded. This index was reviewed on 20 December 2026.
 
 For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads1256.md) from an unexpected zero to a calibration decision. To see how I read a published method alongside my own measurements, start with the [literature and methods readings](#literature-and-methods-readings).
 
@@ -92,7 +92,7 @@ For a first visit, follow the [HX711 to ADS1256 retrospective](from-hx711-to-ads
 | Written | Entry | Scope |
 | --- | --- | --- |
 | 24 Oct 2026 | [What a recovered backup actually proves](2026-10-24-what-a-recovered-backup-proves.md) | Author confirmed three interpretations on 19 Dec 2026. The review involved no new backup or restoration trial. |
-| 24 Oct 2026 | [From a passing review to a traceable release](2026-10-24-from-review-to-traceable-release.md) | Historical revision-label case and illustrative trace; no new release |
+| 24 Oct 2026 | [From a passing review to a traceable release](2026-10-24-from-review-to-traceable-release.md) | Author confirmed three interpretations on 20 Dec 2026. The example traces historical revisions and reports no new release. |
 
 The [blank change-and-exclusion ledger](../templates/change-and-exclusion-ledger.md) supports the data-selection questions raised in these notes.
 

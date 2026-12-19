@@ -2,7 +2,9 @@
 
 **Written:** 24 October 2026  
 **Category:** Research software and evidence tracking  
-**Evidence status:** Interpretation of the public historical records linked below. No new release, deployment or performance result is reported. Researcher review of this interpretation is pending.
+**Evidence status:** This note interprets the public historical records linked below. It reports no new release, deployment or performance result.
+
+**Interpretation review:** On 20 December 2026, I confirmed the three interpretations below.
 
 ## My question
 
@@ -43,7 +45,11 @@ An archived source snapshot may help trace development while still being unsuita
 
 ## What this changes in my research notebook
 
-For each future release case, I want the notebook to answer three questions: which component and snapshot changed, what the evidence supports, and what remains unconfirmed. Historical entries should retain their original evidence cutoff; a later result belongs in a dated follow-up linked to the same component.
+1. **Trace the reviewed version to the running system.** I identify the component and source revision reviewed, record the build inputs and resulting artifact, and check which artifact reached the intended device or server.
+2. **Recheck what changed.** I keep each review with the version it covered. For a revised candidate, I assess which functions the change could affect, repeat the relevant checks and keep unresolved findings open until I have evidence that the fix worked.
+3. **Identify each copy and the evidence behind it.** When I prepare an archive or a public copy, I record how it differs from the operational files. I report review, build, deployment, field behaviour and measurement validity separately.
+
+I keep the original evidence cutoff in each entry and link later findings to the same component in a dated follow-up.
 
 The [evidence guide](../methods/evidence-and-limitations.md) and [sensor-readiness note](2026-10-23-from-sensor-ready-to-research-data.md) describe the next boundary. Even a well-traced software release does not establish sensor accuracy, complete data collection or the suitability of an interval for analysis. Those claims require their own methods and observations.
 
